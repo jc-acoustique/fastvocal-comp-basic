@@ -30,7 +30,7 @@ Claude Code follows [BUILD_WITH_CLAUDE_CODE.md](BUILD_WITH_CLAUDE_CODE.md): it c
 You need CMake 3.22+, Git and a C++17 compiler (Visual Studio 2022 on Windows, Xcode on macOS).
 
 ```
-cmake -S . -B build
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
 ```
 

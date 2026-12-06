@@ -44,8 +44,8 @@ Copy the whole `.vst3` folder (it is a folder, not a single file) to the user's 
 On macOS, sign the copied plugins locally so the system accepts them:
 
 ```
-codesign --force --deep -s - "~/Library/Audio/Plug-Ins/VST3/FastVocal Comp Basic.vst3"
-codesign --force --deep -s - "~/Library/Audio/Plug-Ins/Components/FastVocal Comp Basic.component"
+codesign --force --deep -s - ~/Library/Audio/Plug-Ins/VST3/"FastVocal Comp Basic.vst3"
+codesign --force --deep -s - ~/Library/Audio/Plug-Ins/Components/"FastVocal Comp Basic.component"
 ```
 
 ## 5. Check and hand over
